@@ -67,5 +67,11 @@ A ton of fun practical resources for rev
 
 ## OSINT
 
+- [startme tools](https://start.me/p/wMdQMQ/tools)
+- [startme toolbox](https://start.me/p/rxeRqr/aml-toolbox)
+- [startme Jornadas Osint](https://start.me/p/BnBb5v/jornadas-osint)
+- [Awesome Osint](https://github.com/jivoi/awesome-osint)
+- [Osint Framework](https://osintframework.com/)
+
 
 
