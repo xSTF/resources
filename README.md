@@ -46,10 +46,11 @@ Practice on machines and challenges and learn lots in Port Swigger Academy
 ## CRYPTO
 
 - [Crypto Hack](https://cryptohack.org/challenges/)
-
+- [Crypto Pals Challenges](https://cryptopals.com/)
 
 ## FORENSICS
 
+- [HackThisSite Forensic Missions](https://www.hackthissite.org/)
 
 ## REV
 
@@ -65,4 +66,6 @@ A ton of fun practical resources for rev
 - [more crack-me's](https://crackmes.one/)
 
 ## OSINT
+
+
 
